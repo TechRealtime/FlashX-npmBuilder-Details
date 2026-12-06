@@ -29,6 +29,10 @@
 ![Svelte](https://img.shields.io/badge/Svelte-Supported-10b981?style=flat-square)
 ![Static HTML/CSS/JS](https://img.shields.io/badge/Static_HTML%2FCSS%2FJS-Supported-10b981?style=flat-square)
 
+<br/><br/>
+
+<img src="assets/FlashQuots.png" alt="FlashX npmBuilder Banner" width="100%" />
+
 </div>
 
 ---
